@@ -1,0 +1,16 @@
+# Your 12 packages — with compatible locked versions
+fastapi==0.111.0
+uvicorn==0.29.0
+python-multipart==0.0.9
+langchain==0.1.16
+langchain-openai==0.1.3
+python-dotenv==1.0.1
+pytesseract==0.3.10
+pdf2image==1.17.0
+crewai==0.193.2
+langchain-google-genai>=2.0.0
+langchain-text-splitters>=0.0.2
+langchain-qdrant>=1.0.0
+qdrant-client>=1.0.0
+pydantic-settings>=2.0.0
+pydantic==2.7.1

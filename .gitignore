@@ -1,0 +1,33 @@
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+
+# Claude local settings (contains API keys)
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+data/vector_storage/*
+!data/vector_storage/.gitkeep
+data/temp_uploads/*
+!data/temp_uploads/.gitkeep
+
+# Distribution
+dist/
+build/
+*.egg-info/

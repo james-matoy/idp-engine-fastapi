@@ -1,0 +1,15 @@
+# Your 13 packages
+fastapi==0.111.0
+uvicorn==0.29.0
+python-multipart==0.0.9
+langchain==0.1.16
+langchain-openai==0.1.3
+python-dotenv>=1.0.0
+pytesseract==0.3.10
+pdf2image==1.17.0
+crewai>=0.28.8
+langchain-google-genai>=2.0.0
+langchain-qdrant>=1.0.0
+qdrant-client>=1.0.0
+pydantic-settings>=2.0.0
+pydantic==2.7.1
